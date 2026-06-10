@@ -1,0 +1,6 @@
+{
+  "name": "Automação WhatsApp IA Angola",
+  "description": "Plataforma SaaS completa de Automação de WhatsApp com Inteligência Artificial para empresas angolanas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
